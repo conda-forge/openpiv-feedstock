@@ -1,4 +1,4 @@
-{% set version = "0.26.1" %}
+{% set version = "0.27.1" %}
 
 package:
   name: openpiv
@@ -7,7 +7,7 @@ package:
 source:
   fn: openpiv-{{ version }}.tar.gz
   url: https://github.com/OpenPIV/openpiv-python/archive/v{{ version }}.tar.gz
-  sha256: 2d3cffcd730bcab624e139bca158a6e8ce3da4c3b59e9666f0435f048a5cf539
+  sha256: f7948023b549d6dbb4c0bf16a288d369113d8d9eacd822ac050dd2699cbe07ae
 
 build:
   noarch: python
